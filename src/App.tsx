@@ -295,9 +295,8 @@ function ThemeToggle() {
           current === "dark" ? "light" : "dark"
         )
       }
-      aria-label={`Switch to ${
-        theme === "dark" ? "light" : "dark"
-      } mode`}
+      aria-label={`Switch to ${theme === "dark" ? "light" : "dark"
+        } mode`}
     >
       {theme === "dark" ? <Sun size={17} /> : <Moon size={17} />}
     </button>
@@ -648,6 +647,23 @@ function App() {
               diagnostics, automation and banking.
             </motion.p>
 
+            <motion.p
+              className="hero-tech-stack"
+              initial={{
+                opacity: 0,
+                y: 15,
+              }}
+              animate={{
+                opacity: 1,
+                y: 0,
+              }}
+              transition={{ delay: 0.35, duration: 0.6 }}
+              style={{
+                marginTop: "24px",
+              }}
+            >
+              C# · .NET · React · TypeScript · Node.js · Python · AWS · Azure · AI
+            </motion.p>
             <motion.div
               className="hero-actions"
               initial={{
